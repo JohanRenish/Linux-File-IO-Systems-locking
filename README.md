@@ -1,4 +1,3 @@
-<img width="709" height="903" alt="2" src="https://github.com/user-attachments/assets/f39e0599-24dc-46b1-966e-99845039cd0e" /># Linux-File-IO-Systems-locking
 Ex07-Linux File-IO Systems-locking
 # AIM:
 To Write a C program that illustrates files copying and locking
